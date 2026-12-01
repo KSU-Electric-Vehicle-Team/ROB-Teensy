@@ -79,7 +79,7 @@ namespace MotorControls{
 
     if (!MutexValues::hydraulicBrakeHomed) {
       if (Serial) {
-        Serial.println("Dynamic brake failed to home");
+        Queues::logWrite("Dynamic brake failed to home");
       }
 
       return false;
