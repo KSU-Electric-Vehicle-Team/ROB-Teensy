@@ -16,4 +16,4 @@ namespace Constants{
   };
 }
 
-#endif CONTROL_CONSTANTS // CONTROL_CONSTANTS
+#endif // CONTROL_CONSTANTS
