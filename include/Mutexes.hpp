@@ -142,7 +142,7 @@ namespace RTOS {
     static command_t commands;
 
     static bool ledState;
-    static bool hydraulicBrakeHomed;
+    static volatile bool hydraulicBrakeHomed;
   };
 
 
@@ -161,7 +161,7 @@ namespace RTOS {
 
   // Other mutex values
   bool MutexValues::ledState = false;
-  bool MutexValues::hydraulicBrakeHomed = false;
+  volatile bool MutexValues::hydraulicBrakeHomed = false;
 }
 
 #endif // MUTEXES
