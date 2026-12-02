@@ -1,4 +1,5 @@
-#include <IOConstants.hpp>
+#include "IOConstants.hpp"
+#include "ConversionConstants.hpp"
 using Constants::IOConstants;
 
 #include "Tasking.hpp"
@@ -47,11 +48,11 @@ void setup() {
   );
 
   Mutexes::blinkTimer = xTimerCreate(
-    "Onboard LED blink",                                                                  // Timer name
-    pdMS_TO_TICKS(IOConstants::ledBlinkFrequency * ConversionConstants::secToMillis / 2), // Timer period
-    pdTRUE,                                                                               // Auto-reload
-    (void *)0,                                                                            // Timer ID
-    blinkCallback                                                                         // Callback function
+    "Onboard LED blink",                                                                        // Timer name
+    pdMS_TO_TICKS((1 / IOConstants::ledBlinkFrequency) * ConversionConstants::secToMillis / 2), // Timer period
+    pdTRUE,                                                                                     // Auto-reload
+    (void *)0,                                                                                  // Timer ID
+    blinkCallback                                                                               // Callback function
   );
 
 
