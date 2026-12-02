@@ -1,4 +1,5 @@
 #include <EVT_ODriveCAN.hpp>
+#include "ConversionConstants.hpp"
 
 namespace MotorControls {
   ODriver::ODriver(ODriveCAN & odrv, uint8_t node) : oDrive(odrv), nodeID(node) {
